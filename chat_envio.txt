@@ -4,3 +4,4 @@ método2
 envio de vídeo
 metodo1
 método2
+metodo3
